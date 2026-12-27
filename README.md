@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="GIMP 2026 logo" width="96"></p>
 <h1 align="center">GIMP 2026</h1>
 <p align="center">Free open-source image editor for Windows with layers, masks, non-destructive filters and a Python 3 scripting API</p>
+<p align="center"><b>GIMP 2026 3.2.8 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -99,6 +100,14 @@ The standard 64-bit installer for Intel and AMD processors. There is no separate
 Yes. Python 3 console and plugins use the GIMP API, and scripts can be run from the console or command line to resize, convert or filter whole folders without opening each file.
 
 </details>
+
+<details>
+<summary>Where can I download GIMP 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the GIMP 2026 3.2.8 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: gimp 2026 free download, gimp 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 
