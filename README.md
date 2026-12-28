@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="GIMP 2026 logo" width="96"></p>
 <h1 align="center">GIMP 2026</h1>
 <p align="center">Free open-source image editor for Windows with layers, masks, non-destructive filters and a Python 3 scripting API</p>
-<p align="center"><b>GIMP 2026 3.2.8 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>GIMP 2026 3.2.8 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-3.2.8-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,15 +22,16 @@ Workflows range from photo retouching and logo design to sprite sheets, scan cle
 
 ## Screenshots
 
-![GIMP 3 workspace with the toolbox on the left, a paintbrush options panel and an open image on the canvas](screenshots/gimp_3_workspace.png)
+![GIMP 3 workspace with the toolbox on the left, a paintbrush options panel and an open image on the canvas](screenshots/gimp-2026-1.png)
 
-![GIMP 3 running on Windows 11 with the toolbox, tool options and image window arranged on the desktop](screenshots/gimp_windows11.png)
+![GIMP 3 running on Windows 11 with the toolbox, tool options and image window arranged on the desktop](screenshots/gimp-2026-2.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 - Layer stack with masks, layer groups, blend modes, color tags and alpha handling. Copy, cut and paste work on non-rectangular selections inside layer groups since 3.2.8.
 - Non-destructive GEGL filters sit on a layer as editable entries, so blur, sharpen, curves, levels and dozens of other effects can be changed later without undoing the work.
 - Selection tools include free select, foreground select, scissors, path-based selection and color-based selection with feathering, grow, shrink and border operations.
@@ -38,7 +41,7 @@ Workflows range from photo retouching and logo design to sprite sheets, scan cle
 - Import and export cover PNG, JPEG, TIFF, WebP, PSD, OpenEXR, GIF and animated formats, with metadata editor and viewer fixes included in this build.
 - HiDPI GTK3 interface with themes that now render consistently across platforms, plus dialog placement fixes for multi-monitor desktops and a faster, cancellable font load on quit.
 
-## How it works
+## How to install
 
 1. Press the download button on this page and save the installer from the landing page, then run it and follow the wizard. The setup includes GEGL and the offline documentation.
 2. Start GIMP, pick the default color theme and press New or Open to load a canvas. The toolbox sits on the left and the layers dock on the right.
@@ -120,6 +123,13 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: gimp 2026 · gimp 2026 free download · gimp 2026 full version · gimp 2026 offline installer · gimp 2026 windows 11 · gimp 2026 windows 10 · gimp 2026 setup · gimp 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
