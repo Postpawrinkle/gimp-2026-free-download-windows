@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_gimp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 GIMP 2026 is the current Windows build of the GNU Image Manipulation Program, version 3.2.8, released on 2 November 2026. It is a full raster editor: layers and masks, paths, channels, selections, levels, curves, filters and a text tool, all under the GPL and free of charge. The 3.x line moved the interface to GTK3 with HiDPI support, added non-destructive GEGL filters that stay editable in the layer stack, and replaced the old Script-Fu plugin bridge with a Python 3 API.
@@ -27,7 +27,7 @@ Workflows range from photo retouching and logo design to sprite sheets, scan cle
 ![GIMP 3 running on Windows 11 with the toolbox, tool options and image window arranged on the desktop](screenshots/gimp-2026-2.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_gimp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -121,7 +121,7 @@ Trademarks. All product names, logos, and brands referenced in this repository a
 No warranty. This build is provided on an "as is" basis, without warranty of any kind, express or implied.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_gimp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
