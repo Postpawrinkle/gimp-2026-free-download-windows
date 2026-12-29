@@ -111,7 +111,6 @@ Use the download button on this page — it opens the GIMP 2026 3.2.8 offline in
 
 </details>
 
-
 ## Notes
 
 Independent distribution. This repository publishes a standalone package assembled by independent maintainers. It is not an official release from any third-party vendor and is not sponsored, endorsed by, or affiliated with any trademark holder whose product name may be referenced in this documentation.
@@ -123,9 +122,6 @@ No warranty. This build is provided on an "as is" basis, without warranty of any
 <p align="center">
   <a href="https://software-expert.cc/download_gimp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: gimp 2026 · gimp 2026 free download · gimp 2026 full version · gimp 2026 offline installer · gimp 2026 windows 11 · gimp 2026 windows 10 · gimp 2026 setup · gimp 2026 x64*
 
 ## Credits
 
