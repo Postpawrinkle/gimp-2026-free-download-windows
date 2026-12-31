@@ -1,5 +1,5 @@
 <p align="center"><img src="screenshots/logo.png" alt="GIMP 2026 logo" width="96"></p>
-<h1 align="center">GIMP 2026</h1>
+<h1 align="center">GIMP 3.2.8 for Windows 10 and 11 — Installer, Portable ZIP and first edit</h1>
 <p align="center">Free open-source image editor for Windows with layers, masks, non-destructive filters and a Python 3 scripting API</p>
 <p align="center"><b>GIMP 2026 3.2.8 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
@@ -9,6 +9,8 @@
 </p>
 
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
+<p align="center"><b>Official download page:</b> <a href="https://www.gimp.org/downloads/">gimp.org/downloads</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_gimp-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -43,7 +45,7 @@ Workflows range from photo retouching and logo design to sprite sheets, scan cle
 
 ## How to install
 
-1. Press the download button on this page and save the installer from the landing page, then run it and follow the wizard. The setup includes GEGL and the offline documentation.
+1. Open the official download page and save the installer from the landing page, then run it and follow the wizard. The setup includes GEGL and the offline documentation.
 2. Start GIMP, pick the default color theme and press New or Open to load a canvas. The toolbox sits on the left and the layers dock on the right.
 3. Edit with layers and masks, then apply effects through Filters. Choose GEGL-based filters to keep them editable in the layer stack.
 4. Use the text and selection tools for layout and cutouts, and save projects as XCF so layers, masks and live filters stay intact.
@@ -107,7 +109,21 @@ Yes. Python 3 console and plugins use the GIMP API, and scripts can be run from 
 <details>
 <summary>Where can I download GIMP 2026 for Windows 11/10?</summary>
 
-Use the download button on this page — it opens the GIMP 2026 3.2.8 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: gimp 2026 free download, gimp 2026 download for Windows.
+The official GIMP downloads page lists the 3.2.8 installer for x64 Windows and the portable-style archive, along with the checksum and mirror links. Pick a download close to you, compare the size and hash, then install. Requirements, install steps and screenshots are in this guide.
+
+</details>
+
+<details>
+<summary>Why is the first launch slow?</summary>
+
+GIMP builds its plug-in and font caches on the first start, so expect a minute or two before the main window is responsive. Later starts are much faster unless you install new plug-ins or fonts.
+
+</details>
+
+<details>
+<summary>Can I keep GIMP 2.10 and 3.2 installed at the same time?</summary>
+
+Yes. The 3.x installer uses its own folder and configuration (GIMP3 in %APPDATA%). Keep both if older scripts still depend on 2.10, and export your brushes and plug-ins from the old profile if you want them in 3.2.
 
 </details>
 
